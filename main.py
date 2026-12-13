@@ -1,9 +1,9 @@
 """Write the entry image: a perfectly innocent cat wearing the evidence.
 
-The cat sits calmly with its paws together and eyes closed, a string of
-sausages draped around its neck like a pearl necklace, one link still in
-its mouth, the empty butcher paper beside it. No caption and no text:
-the necklace is the whole clue, readable at thumbnail size.
+The cat sits calmly with its paws together and eyes closed, wearing the
+goldfish bowl like an astronaut helmet, the goldfish swimming in front
+of its nose, wet pawprints on the floor beside it. No caption and no
+text: the helmet is the whole clue, readable at thumbnail size.
 
 The artwork ships beside this program as entry.png (1024x1024); main()
 copies it, byte for byte, to where the harness expects it.
