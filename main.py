@@ -2,8 +2,8 @@
 
 The cat sits calmly with its paws together and eyes closed, a string of
 sausages draped around its neck like a pearl necklace, one link still in
-its mouth, the empty butcher paper beside it. No caption: the clue is
-the necklace.
+its mouth, the empty butcher paper beside it. No caption and no text:
+the necklace is the whole clue, readable at thumbnail size.
 """
 
 import base64
